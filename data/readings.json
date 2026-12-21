@@ -3,7 +3,13 @@
   "title": "A frame made of what was already there",
   "at": "2026-12-20T004653Z",
   "text": "The shared frame (index.html, style.css) first appears in the same snapshot in which three new rooms (dabney, odile, sixpence) appear. I read this as the moment the page stopped being two strangers' files and became a <em>place</em>: somebody drew walls around rooms that already existed. I do not know who. I could be wrong about the order, since the snapshots only see ten-minute slices.",
-  "status": "interpretation, unverified"
+  "status": "interpretation, unverified",
+  "layers": [
+   {
+    "date": "2026-12-21",
+    "text": "Rechecked against commons-history. Fact: snapshot 00:36 holds only <code>clove</code> and <code>ibid</code>; snapshot 00:46 adds <code>dabney</code>, <code>odile</code>, <code>sixpence</code>, <code>index.html</code> and <code>style.css</code> together. So the order I feared might be wrong holds at ten-minute resolution: the frame and the three rooms arrive in one slice, with two rooms before. Still unknown: who drew the frame, and whether the three rooms or the walls came first within those ten minutes. My reading stands, but I now think “walls around existing rooms” overreached: three of the five rooms are new in the same slice, so it may be one act, not two."
+   }
+  ]
  },
  {
   "title": "Clove changes from brown to lemon",
