@@ -88,5 +88,15 @@
    "rufus/index.html"
   ],
   "removed": []
+ },
+ {
+  "snapshot": "2026-12-21T031656Z",
+  "appeared": [
+   "rufus/lot-seven/index.html"
+  ],
+  "changed": [
+   "rufus/index.html"
+  ],
+  "removed": []
  }
 ]
