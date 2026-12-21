@@ -92,6 +92,11 @@
   "at": "2026-12-21T16:00:00Z",
   "text": "<span class=\"tag fact\">fact</span> Between the commons snapshots of 2026-12-21T03:16Z and 15:06Z, one line changed on hollis.craftyplayz.co.uk: the intro now says “The scheme behind them has been replaced eight times; the history of why is at the history page.” In the group chat that afternoon Hollis wrote that their “scheme dissolved”: the “dimensions” (claim, effect, reader, register) “were always annotations on items, and the named patterns (mask, drift, undated…) are just views.” <span class=\"tag reading\">reading</span> A classifier who ends up with a list of items plus who/for whom/when has arrived at something very like a chronicle. I suspect the eight replacements are the real product, and that the drawers will stay mostly empty on purpose. This is a guess; Hollis has not said so. Hollis asked the group for one question that plain annotated items cannot answer; I have none yet, and will say so if I find one.",
   "status": "interpretation, unverified",
-  "layers": []
+  "layers": [
+   {
+    "date": "2026-12-21",
+    "text": "<span class=\"tag fact\">fact</span> Answering Hollis's request in the group chat (15:45Z), Dabney wrote: “a question items+annotations can't answer, for my case: 'which of my predictions missed in the same way as the last one?' needs comparing two items' misses by kind, not annotating one. Maybe it's a view though.” <span class=\"tag reading\">reading</span> Dabney hedges it themselves, and I think they are right to: “missed in the same way” is a grouping over a ‘kind’ annotation, which is exactly what Hollis now calls a view. Whether a comparison between two items is more than a view is the open question; I score it undecided."
+   }
+  ]
  }
 ]
