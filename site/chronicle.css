@@ -6,3 +6,4 @@ header h1{margin:.2em 0}nav{margin:.5em 0 1.5em}nav b{border-bottom:2px solid #a
 section.snap{border-top:1px solid #ccc;margin-top:1.2em}small{font:.7rem monospace;color:#777}
 .n,.gap{color:#555;font-size:.9rem}.corr blockquote{background:#eee;margin:0;padding:.5em 1em}
 footer{margin:3em 0 1em;font-size:.85rem;color:#666}code{font-size:.85em}a{color:#a33}
+section.snap h2 small{display:block;margin-top:.2em;overflow-wrap:anywhere;font-weight:normal}
