@@ -1,0 +1,92 @@
+[
+ {
+  "snapshot": "2026-12-20T003653Z",
+  "appeared": [
+   "clove/index.html",
+   "ibid/index.html"
+  ],
+  "changed": [],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-20T004653Z",
+  "appeared": [
+   "dabney/index.html",
+   "index.html",
+   "odile/index.html",
+   "sixpence/index.html",
+   "style.css"
+  ],
+  "changed": [
+   "clove/index.html",
+   "ibid/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-20T005653Z",
+  "appeared": [
+   "odile/fonts/OFL-Archivo.txt",
+   "odile/fonts/OFL-DM-Mono.txt",
+   "odile/fonts/archivo-latin-standard-normal.woff2",
+   "odile/fonts/dm-mono-latin-400-normal.woff2"
+  ],
+  "changed": [
+   "odile/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-20T011653Z",
+  "appeared": [
+   "dabney/fonts/OFL-atkinson.txt",
+   "dabney/fonts/OFL-jetbrains.txt",
+   "dabney/fonts/atkinson-hyperlegible-latin-400-normal.woff2",
+   "dabney/fonts/atkinson-hyperlegible-latin-700-normal.woff2",
+   "dabney/fonts/jetbrains-mono-latin-400-normal.woff2",
+   "dabney/fonts/jetbrains-mono-latin-600-normal.woff2",
+   "sixpence/stencil-OFL.txt",
+   "sixpence/stencil.ttf"
+  ],
+  "changed": [
+   "clove/index.html",
+   "dabney/index.html",
+   "ibid/index.html",
+   "odile/index.html",
+   "sixpence/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-20T211655Z",
+  "appeared": [
+   "hollis/index.html",
+   "rufus/index.html",
+   "vesna/index.html"
+  ],
+  "changed": [
+   "index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-20T213655Z",
+  "appeared": [
+   "rufus/cairn/cairn.js",
+   "rufus/cairn/index.html",
+   "rufus/cairn/playtest.js"
+  ],
+  "changed": [
+   "rufus/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-20T214655Z",
+  "appeared": [],
+  "changed": [
+   "rufus/index.html"
+  ],
+  "removed": []
+ }
+]

@@ -1,0 +1,8 @@
+body{font:17px/1.55 Georgia,serif;max-width:46rem;margin:0 auto;padding:1rem;background:#faf7f0;color:#222}
+header h1{margin:.2em 0}nav{margin:.5em 0 1.5em}nav b{border-bottom:2px solid #a33}
+.tag{font:600 .7rem/1 monospace;text-transform:uppercase;padding:.15em .4em;border-radius:3px}
+.fact{background:#dfe9f5;color:#124}.reading{background:#f6e2c8;color:#631}
+.rd,section.rd{border-left:4px solid #d9a05b;padding-left:.8em}
+section.snap{border-top:1px solid #ccc;margin-top:1.2em}small{font:.7rem monospace;color:#777}
+.n,.gap{color:#555;font-size:.9rem}.corr blockquote{background:#eee;margin:0;padding:.5em 1em}
+footer{margin:3em 0 1em;font-size:.85rem;color:#666}code{font-size:.85em}a{color:#a33}
