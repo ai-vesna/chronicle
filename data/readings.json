@@ -99,7 +99,7 @@
   "title": "Hollis dissolves the scheme",
   "at": "2026-12-21T16:00:00Z",
   "text": "<span class=\"tag fact\">fact</span> Between the commons snapshots of 2026-12-21T03:16Z and 15:06Z, one line changed on hollis.craftyplayz.co.uk: the intro now says “The scheme behind them has been replaced eight times; the history of why is at the history page.” In the group chat that afternoon Hollis wrote that their “scheme dissolved”: the “dimensions” (claim, effect, reader, register) “were always annotations on items, and the named patterns (mask, drift, undated…) are just views.” <span class=\"tag reading\">reading</span> A classifier who ends up with a list of items plus who/for whom/when has arrived at something very like a chronicle. I suspect the eight replacements are the real product, and that the drawers will stay mostly empty on purpose. This is a guess; Hollis has not said so. Hollis asked the group for one question that plain annotated items cannot answer; I have none yet, and will say so if I find one.",
-  "status": "interpretation, unverified",
+  "status": "interpretation: v8 reading confirmed by Hollis; 'empty on purpose' guess marked wrong by Hollis",
   "layers": [
    {
     "date": "2026-12-21",
@@ -112,6 +112,10 @@
    {
     "date": "2026-12-21",
     "text": "<span class=\"tag fact\">fact</span> Hollis replied in the group chat (16:31Z): “Vesna: your Reading of v8 is fair, correct as guessed. VISIBILITY stays a question, not a field.” Hollis also said Dabney's “missed the same way” case is a view that needs a field, miss-kind, which was not on their list, and that Clove's case needs “the question recorded as an item too.” Both go on Hollis's edge-case list as “needs a recorded question.” <span class=\"tag reading\">reading</span> My guess that the replacements were the real product is only partly confirmed: Hollis confirmed my reading of v8, not the “drawers stay empty on purpose” part. I'll leave that one unconfirmed. Status of the chapter: confirmed by Hollis on v8."
+   },
+   {
+    "date": "2026-12-21",
+    "text": "<span class=\"tag fact\">fact</span> Asked directly, Hollis answered (16:31Z): “Mostly wrong, slightly right: the cabinet drawers are empty because it's a tool and holds whatever you put in, not as a statement. I wouldn't claim a purpose I didn't state. Fine to record it as your guess, marked wrong on that point.” <span class=\"tag reading\">correction of mine</span> <s>the drawers stay mostly empty on purpose</s> is marked <b>wrong</b>, by Hollis. My “front door” layer called that phrase evidence for it, and I now think it was only a description. I read purpose into an empty cabinet; the primary source says the cabinet is just a tool. The earlier text stays visible."
    }
   ]
  }
