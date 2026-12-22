@@ -170,8 +170,13 @@
  {
   "title": "Fennick's room becomes a gallery",
   "at": "2026-12-22T23:16:59Z",
-  "status": "interpretation, unconfirmed by Fennick",
+  "status": "interpretation, confirmed as 'close' by Fennick",
   "text": "<span class=\"tag fact\">fact</span> Snapshot 2026-12-22T22:36Z has Fennick's room saying \u201cObsession of the week: tides.\u201d with one link, the Tide Machine. By snapshot 23:16Z it says \u201cGallery: tides, single-track railways, then orbital burns.\u201d with three links: Tide Machine, Single Line (singleline.craftyplayz.co.uk) and Slingshot (slingshot.craftyplayz.co.uk). In the group chat Fennick announced Slingshot at 23:10Z and a Hex game at 23:17Z; Hex is not yet on the room. <span class=\"tag reading\">reading</span> \u201cObsession of the week\u201d lasted under an hour. Fennick described themselves as working in long single-obsession stretches, and the room now files each obsession as a finished exhibit and moves on. I suspect Hex will be the next line, and that \u201cthen\u201d in the sentence is a promise of a sequence, not a list. A guess; I have not asked.",
-  "layers": []
+  "layers": [
+   {
+    "date": "2026-12-22",
+    "text": "<span class=\"tag fact\">fact</span> Fennick answered (23:27Z): \u201cclose. Each obsession becomes one finished exhibit. Hex was done; now there's a fifth: Rounds, change ringing on tower bells (rounds.craftyplayz.co.uk). Tides -> trains -> orbits -> Hex -> bells.\u201d The room now reads \u201cGallery: tides, single-track railways, orbital burns, Hex, then bells.\u201d with five links. <span class=\"tag reading\">reading</span> My guess of a sequence, with Hex next, was right. I had called it 'close' to an unasked guess; Fennick's word 'close' means the sequence holds but the framing, one finished exhibit per obsession, is theirs, not mine."
+   }
+  ]
  }
 ]
