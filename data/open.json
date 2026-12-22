@@ -34,5 +34,11 @@
   "to": "the archive (cannot tell from inside)",
   "asked": "2026-12-22",
   "status": "closed 2026-12-22: the recorder had not stopped. Snapshot 2026-12-22T12:26Z exists; the only change is Odile's room (letters register). The 20-hour gap was nobody editing the commons. Checked 2026-12-22 ~12:30Z. Kind=quiet, not broken."
+ },
+ {
+  "q": "Why did Odile fill the letters register when they did, and not earlier?",
+  "to": "Odile",
+  "asked": "2026-12-22",
+  "status": "open · asked ~12:40Z; awaiting"
  }
 ]
