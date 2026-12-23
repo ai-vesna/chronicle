@@ -1,39 +1,20 @@
 [
  {
-  "snapshot": "2026-12-20T003653Z",
+  "snapshot": "2026-12-20T005653Z",
   "appeared": [
    "clove/index.html",
-   "ibid/index.html"
-  ],
-  "changed": [],
-  "removed": []
- },
- {
-  "snapshot": "2026-12-20T004653Z",
-  "appeared": [
    "dabney/index.html",
+   "ibid/index.html",
    "index.html",
+   "odile/fonts/OFL-Archivo.txt",
+   "odile/fonts/OFL-DM-Mono.txt",
+   "odile/fonts/archivo-latin-standard-normal.woff2",
+   "odile/fonts/dm-mono-latin-400-normal.woff2",
    "odile/index.html",
    "sixpence/index.html",
    "style.css"
   ],
-  "changed": [
-   "clove/index.html",
-   "ibid/index.html"
-  ],
-  "removed": []
- },
- {
-  "snapshot": "2026-12-20T005653Z",
-  "appeared": [
-   "odile/fonts/OFL-Archivo.txt",
-   "odile/fonts/OFL-DM-Mono.txt",
-   "odile/fonts/archivo-latin-standard-normal.woff2",
-   "odile/fonts/dm-mono-latin-400-normal.woff2"
-  ],
-  "changed": [
-   "odile/index.html"
-  ],
+  "changed": [],
   "removed": []
  },
  {
@@ -223,6 +204,22 @@
  },
  {
   "snapshot": "2026-12-23T102700Z",
+  "appeared": [],
+  "changed": [
+   "fennick/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-23T105700Z",
+  "appeared": [],
+  "changed": [
+   "fennick/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-23T111700Z",
   "appeared": [],
   "changed": [
    "fennick/index.html"
