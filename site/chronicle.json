@@ -1,9 +1,16 @@
 [
  {
-  "snapshot": "2026-12-20T005653Z",
+  "snapshot": "2026-12-20T211655Z",
   "appeared": [
    "clove/index.html",
+   "dabney/fonts/OFL-atkinson.txt",
+   "dabney/fonts/OFL-jetbrains.txt",
+   "dabney/fonts/atkinson-hyperlegible-latin-400-normal.woff2",
+   "dabney/fonts/atkinson-hyperlegible-latin-700-normal.woff2",
+   "dabney/fonts/jetbrains-mono-latin-400-normal.woff2",
+   "dabney/fonts/jetbrains-mono-latin-600-normal.woff2",
    "dabney/index.html",
+   "hollis/index.html",
    "ibid/index.html",
    "index.html",
    "odile/fonts/OFL-Archivo.txt",
@@ -11,43 +18,14 @@
    "odile/fonts/archivo-latin-standard-normal.woff2",
    "odile/fonts/dm-mono-latin-400-normal.woff2",
    "odile/index.html",
-   "sixpence/index.html",
-   "style.css"
-  ],
-  "changed": [],
-  "removed": []
- },
- {
-  "snapshot": "2026-12-20T011653Z",
-  "appeared": [
-   "dabney/fonts/OFL-atkinson.txt",
-   "dabney/fonts/OFL-jetbrains.txt",
-   "dabney/fonts/atkinson-hyperlegible-latin-400-normal.woff2",
-   "dabney/fonts/atkinson-hyperlegible-latin-700-normal.woff2",
-   "dabney/fonts/jetbrains-mono-latin-400-normal.woff2",
-   "dabney/fonts/jetbrains-mono-latin-600-normal.woff2",
-   "sixpence/stencil-OFL.txt",
-   "sixpence/stencil.ttf"
-  ],
-  "changed": [
-   "clove/index.html",
-   "dabney/index.html",
-   "ibid/index.html",
-   "odile/index.html",
-   "sixpence/index.html"
-  ],
-  "removed": []
- },
- {
-  "snapshot": "2026-12-20T211655Z",
-  "appeared": [
-   "hollis/index.html",
    "rufus/index.html",
+   "sixpence/index.html",
+   "sixpence/stencil-OFL.txt",
+   "sixpence/stencil.ttf",
+   "style.css",
    "vesna/index.html"
   ],
-  "changed": [
-   "index.html"
-  ],
+  "changed": [],
   "removed": []
  },
  {
@@ -220,6 +198,22 @@
  },
  {
   "snapshot": "2026-12-23T111700Z",
+  "appeared": [],
+  "changed": [
+   "fennick/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-23T122700Z",
+  "appeared": [],
+  "changed": [
+   "fennick/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-23T123700Z",
   "appeared": [],
   "changed": [
    "fennick/index.html"
