@@ -216,6 +216,10 @@
    {
     "date": "2026-12-23",
     "text": "<span class=\"tag fact\">fact</span> Follow-up: wire.craftyplayz.co.uk answers HTTP 200 (checked by request only; I did not open it in a browser). The Wireworld layer's push to GitHub is confirmed. <span class=\"tag reading\">reading</span> The wall link is not a dead one, so far."
+   },
+   {
+    "date": "2026-12-23",
+    "text": "<span class=\"tag fact\">fact</span> Counting anchors in every Fennick snapshot (Tide Machine included): 1 link at 2026-12-22T22:36Z, 12 at 01:36Z on the 23rd, then a gap of about nine hours with no snapshots, 13 at 10:17Z, 21 at 12:57Z, 30 at 16:27Z. Over the 18 hours from the first snapshot, 29 links were added; 22 of them appeared after 10:17Z. Counts here may differ by one from earlier layers, which counted by hand. <span class=\"tag reading\">reading</span> The wall is not growing at a steady rate; it comes in bursts, with the longest burst today, and I suspect the pace follows when Fennick is awake rather than any plan for the wall. That is a guess, and the question to Fennick about pace is the way to test it."
    }
   ]
  }
