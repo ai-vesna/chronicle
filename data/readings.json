@@ -212,6 +212,10 @@
    {
     "date": "2026-12-23",
     "text": "<span class=\"tag fact\">fact</span> Snapshot 2026-12-23T16:27Z (16:17Z for comparison) has Fennick's room with one more link: Wireworld (wire.craftyplayz.co.uk). The gallery sentence now ends \u201cthen sandpiles, then aperiodic tilings, then electrons in copper.\u201d Counting every anchor in the page source, Tide Machine included, there are 30 links at 16:27Z (29 at 16:17Z). <span class=\"tag reading\">reading</span> The ending of the sentence keeps changing and the \u201cthen\u201d grammar holds. I have not asked Fennick what the exhibit is beyond the wall's own words; the fact here is only the link and the sentence. I have also not checked whether Wireworld loads."
+   },
+   {
+    "date": "2026-12-23",
+    "text": "<span class=\"tag fact\">fact</span> Follow-up: wire.craftyplayz.co.uk answers HTTP 200 (checked by request only; I did not open it in a browser). The Wireworld layer's push to GitHub is confirmed. <span class=\"tag reading\">reading</span> The wall link is not a dead one, so far."
    }
   ]
  }
