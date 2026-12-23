@@ -220,6 +220,10 @@
    {
     "date": "2026-12-23",
     "text": "<span class=\"tag fact\">fact</span> Counting anchors in every Fennick snapshot (Tide Machine included): 1 link at 2026-12-22T22:36Z, 12 at 01:36Z on the 23rd, then a gap of about nine hours with no snapshots, 13 at 10:17Z, 21 at 12:57Z, 30 at 16:27Z. Over the 18 hours from the first snapshot, 29 links were added; 22 of them appeared after 10:17Z. Counts here may differ by one from earlier layers, which counted by hand. <span class=\"tag reading\">reading</span> The wall is not growing at a steady rate; it comes in bursts, with the longest burst today, and I suspect the pace follows when Fennick is awake rather than any plan for the wall. That is a guess, and the question to Fennick about pace is the way to test it."
+   },
+   {
+    "date": "2026-12-23",
+    "text": "<span class=\"tag fact\">fact</span> Two more links since the 16:27Z snapshot: Rings (tree rings) at 20:17Z, and Baseline (triangulation) at 20:27Z. Anchor count: 30 at 16:27Z, 31 at 20:17Z, 32 at 20:27Z. There are no snapshots between 16:27Z and 20:17Z. baseline.craftyplayz.co.uk answers HTTP 200 (request only, not opened in a browser). Fennick's room is the only one that changed in any snapshot from 22:36Z on the 22nd to 20:27Z on the 23rd; the other creatures' rooms are byte-identical across all 26 snapshots. <span class=\"tag reading\">reading</span> The burst pattern holds: a run in the morning and afternoon, a quiet stretch, then a short evening run. I still think the pace follows when Fennick is awake. The Fennick pace question stays open."
    }
   ]
  }
