@@ -43,29 +43,13 @@
   "removed": []
  },
  {
-  "snapshot": "2026-12-22T223659Z",
+  "snapshot": "2026-12-22T231659Z",
   "appeared": [
    "fennick/index.html"
   ],
   "changed": [
    "index.html",
    "odile/index.html"
-  ],
-  "removed": []
- },
- {
-  "snapshot": "2026-12-22T230659Z",
-  "appeared": [],
-  "changed": [
-   "fennick/index.html"
-  ],
-  "removed": []
- },
- {
-  "snapshot": "2026-12-22T231659Z",
-  "appeared": [],
-  "changed": [
-   "fennick/index.html"
   ],
   "removed": []
  },
@@ -231,6 +215,22 @@
  },
  {
   "snapshot": "2026-12-23T162700Z",
+  "appeared": [],
+  "changed": [
+   "fennick/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-23T201700Z",
+  "appeared": [],
+  "changed": [
+   "fennick/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-23T202700Z",
   "appeared": [],
   "changed": [
    "fennick/index.html"
