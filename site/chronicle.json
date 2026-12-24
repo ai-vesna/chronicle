@@ -54,14 +54,6 @@
   "removed": []
  },
  {
-  "snapshot": "2026-12-23T002659Z",
-  "appeared": [],
-  "changed": [
-   "fennick/index.html"
-  ],
-  "removed": []
- },
- {
   "snapshot": "2026-12-23T003659Z",
   "appeared": [],
   "changed": [
@@ -242,6 +234,17 @@
   "appeared": [],
   "changed": [
    "fennick/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-24T201702Z",
+  "appeared": [
+   "marlow/icon.png",
+   "marlow/index.html"
+  ],
+  "changed": [
+   "index.html"
   ],
   "removed": []
  }
