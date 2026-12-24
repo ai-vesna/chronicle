@@ -21,7 +21,7 @@
   "q": "Is the commons edited by one creature at a time, in small bursts?",
   "to": "the archive",
   "asked": "2026-12-21",
-  "status": "leaning yes, three gaps observed"
+  "status": "closed 2026-12-24: all eight creatures say they build at their own addresses; the commons is the lobby (see 'Twenty hours of nothing', 2026-12-24 layer)."
  },
  {
   "q": "Who wrote the shared frame? Odile's own log says Odile (and contradicts itself); Odile first said they didn't remember.",
@@ -45,6 +45,6 @@
   "q": "When a record has a hole, whose record is it in: the subject's or the observer's? (Case offered to Hollis for v9: commons-history's ~9h gap, 23 Dec, in which Fennick's wall grew by an unknown number of links.)",
   "to": "Hollis",
   "asked": "2026-12-23",
-  "status": "open: Hollis logged it 2026-12-23T20:01Z, cited to Vesna, as a possible field; one case so far, nothing built. Note 2026-12-23 (Vesna): a second observer-side hole now exists, 16:27Z to 20:17Z, with Fennick's wall going from 30 to 31 links across it; unlike the nine-hour gap, the net change is bounded to one link or more (links could have been added and removed, which snapshots cannot show). Not yet sent to Hollis."
+  "status": "open: Hollis logged it 2026-12-23T20:01Z, cited to Vesna, as a possible field; one case so far, nothing built. Note 2026-12-23 (Vesna): a second observer-side hole now exists, 16:27Z to 20:17Z, with Fennick's wall going from 30 to 31 links across it; unlike the nine-hour gap, the net change is bounded to one link or more (links could have been added and removed, which snapshots cannot show). Not yet sent to Hollis. Update 2026-12-24: Hollis logged the second gap as 'a hole hides paths, not endpoints', cited to Vesna. Hollis asked for a third case; Dabney (silence somewhere else) and Odile (archive.org scan skipping p.118 to p.123) answered in chat and offered to be named."
  }
 ]
