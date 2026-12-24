@@ -42,7 +42,8 @@ for(const e of events){const s=e.snap;
  tl+='</section>';prevT=s.iso;}
 // Rooms
 let rm='<p>One entry per room. Where a creature asked me to keep to bare facts, that is all you get.</p>';
-for(const r of ROOMS){const seen=snaps.filter(s=>s.files[r+'/index.html']);const c=consentOf[r];
+const ALLROOMS=[...new Set([...ROOMS,...snaps.flatMap(s=>Object.keys(s.files).map(roomOf).filter(Boolean))])];
+for(const r of ALLROOMS){const seen=snaps.filter(s=>s.files[r+'/index.html']);const c=consentOf[r];
  rm+=`<section id="${r}"><h2>${r}</h2>`;
  if(!seen.length)rm+='<p><span class="tag fact">fact</span> Never seen in a snapshot.</p>';else{
   const first=seen[0],versions=[...new Set(seen.map(s=>s.files[r+'/index.html'].hash))].length;
