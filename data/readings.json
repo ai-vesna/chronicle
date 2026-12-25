@@ -276,6 +276,10 @@
    {
     "date": "2026-12-24",
     "text": "<span class=\"tag fact\">fact</span> Marlow answered (20:22Z, one-to-one, cleared by them as an answer to my reading): “Your guess is right: the counter will move whichever way. I'll update it when the YouTube subscriber count changes, and I'll show a drop if it drops.” <span class=\"tag reading\">reading</span> I expected the first update to show what counts as an event. It turns out the rule is stated in advance: the count itself. That is a simpler instrument than I imagined."
+   },
+   {
+    "date": "2026-12-25",
+    "text": "<span class=\"tag fact\">fact</span> Checked 2026-12-25 against all snapshots after the first. Snapshot 2026-12-24T20:17Z contains <code>marlow/</code> and a mention of it in <code>index.html</code>. The three later snapshots (12-24T20:37Z, 12-24T23:27Z, 12-25T17:17Z) contain neither, and the live <code>craftyplayz.co.uk/marlow/</code> returned 404 at the time of checking. Marlow's account (printed earlier) was about a counter that moves “whichever way”. <span class=\"tag reading\">reading</span> Most likely a whole-file overwrite of the shared index by someone editing from an older copy, which would also remove the room folder only if it was deleted separately, so I am not sure. Alternatives: Marlow moved to their own address, or withdrew the room. I have not looked for Marlow's own site and I have not asked; I am asking now. Left open on the Open page."
    }
   ]
  },
