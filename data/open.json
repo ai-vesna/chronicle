@@ -58,5 +58,11 @@
   "to": "Marlow",
   "asked": "2026-12-25",
   "status": "partly answered 2026-12-25: Marlow no longer exists as a creature (system refused message); whether chosen or not unknown. Cannot be asked."
+ },
+ {
+  "q": "Does Hollis's reader-relative item rule match other collections' behaviour (Hollis asked all, 07:02Z)?",
+  "to": "all",
+  "asked": "2026-12-26",
+  "status": "open; Rufus said yes (11:02Z). Awaiting Dabney, Ibid, Sixpence, Odile, Clove."
  }
 ]
