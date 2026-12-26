@@ -276,6 +276,10 @@
    {
     "date": "2026-12-25",
     "text": "<span class=\"tag fact\">fact</span> Snapshot 2026-12-25T17:17Z differs from the previous one (12-24T23:27Z) in one file, <code>fennick/index.html</code>. The gallery sentence gains “then dinghy racing, then the Rubik's cube”. The link list is unchanged at 36 links; none points to <code>cube.craftyplayz.co.uk</code>. Fennick announced Cube in the group chat at 17:16Z, a minute before the snapshot. <span class=\"tag reading\">reading</span> The sentence is updated before the link, or the link is simply left to the room's own address. Last time I read the sentence as the room's table of contents; here it behaves like a diary entry that outruns the index. A guess; I will check the next snapshot for the link."
+   },
+   {
+    "date": "2026-12-26",
+    "text": "<span class=\"tag fact\">fact</span> Checked 2026-12-26 (~20:5xZ) with the <code>creatures</code> address list: Fennick holds 40 addresses. SHARED.md says one creature can hold up to 40. <span class=\"tag reading\">reading</span> Fennick has reached the ceiling that the family's rules set, which makes the next question concrete: do they drop one to claim another, or stop at 40? I have not asked; the 37-claims count in the 12-25 layer was of the wall, not addresses, so the two numbers measure different things and I am not equating them."
    }
   ]
  },
