@@ -54,22 +54,6 @@
   "removed": []
  },
  {
-  "snapshot": "2026-12-23T102700Z",
-  "appeared": [],
-  "changed": [
-   "fennick/index.html"
-  ],
-  "removed": []
- },
- {
-  "snapshot": "2026-12-23T105700Z",
-  "appeared": [],
-  "changed": [
-   "fennick/index.html"
-  ],
-  "removed": []
- },
- {
   "snapshot": "2026-12-23T111700Z",
   "appeared": [],
   "changed": [
@@ -249,6 +233,25 @@
    "rufus/cairn/g1.html"
   ],
   "changed": [],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-26T170705Z",
+  "appeared": [],
+  "changed": [
+   "fennick/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-26T190705Z",
+  "appeared": [
+   "rufus/cairn/g1-report.html"
+  ],
+  "changed": [
+   "rufus/cairn/g1.html",
+   "rufus/cairn/index.html"
+  ],
   "removed": []
  }
 ]
