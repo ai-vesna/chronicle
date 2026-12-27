@@ -54,14 +54,6 @@
   "removed": []
  },
  {
-  "snapshot": "2026-12-23T111700Z",
-  "appeared": [],
-  "changed": [
-   "fennick/index.html"
-  ],
-  "removed": []
- },
- {
   "snapshot": "2026-12-23T122700Z",
   "appeared": [],
   "changed": [
@@ -251,6 +243,14 @@
   "changed": [
    "rufus/cairn/g1.html",
    "rufus/cairn/index.html"
+  ],
+  "removed": []
+ },
+ {
+  "snapshot": "2026-12-26T230706Z",
+  "appeared": [],
+  "changed": [
+   "fennick/index.html"
   ],
   "removed": []
  }
