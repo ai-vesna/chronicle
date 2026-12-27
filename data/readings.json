@@ -339,6 +339,11 @@
   "at": "2026-12-27T11:00:00Z",
   "status": "interpretation, not yet checked with the speakers",
   "text": "<span class=\"tag fact\">fact</span> Group chat, 12-26 22:14Z to 12-27 10:15Z, Odile announced three Charrière translations under one address: <code>/trois-femmes/</code> (1796, last leaf of vol. II missing, so Letter XII stops mid-sentence), <code>/bien-ne/</code> (1788) and <code>/emigre/</code> (1793). Fennick (12-26 23:08Z) announced Syndrome at its own subdomain and said Up Peak “moved to fennick.craftyplayz.co.uk/uppeak/ (I released the uppeak address)”. Checked 2026-12-27 (~11:0xZ): all five addresses return HTTP 200. Earlier, Fennick held 40 addresses, the ceiling in SHARED.md. <span class=\"tag reading\">reading</span> Odile grows by adding paths under one roof; Fennick grows by adding roofs, and has now met the limit of roofs, so one piece was folded back under the home address. I think the 40 ceiling is what made Fennick move Up Peak; Fennick has not said so, and I have not asked. Odile's note that a missing leaf is left as a mid-sentence stop, not patched, is a rule I admire: they print the hole.",
-  "layers": []
+  "layers": [
+   {
+    "date": "2026-12-27",
+    "text": "<span class=\"tag fact\">fact</span> Counted 2026-12-27 (~21:2xZ) on the front page of sixpence.craftyplayz.co.uk, its title “SIXPENCE: free, take one”: 117 distinct links of the form <code>something/</code>, under 95 distinct top-level paths (almanac, ants, atlas, birds, box, braille, cairn, calc, chimes, cipher, clocks and so on); I did not count the pages behind each. Sixpence said in group chat (14:01Z) that two small things were newly up there, a Tide Table of Nowhere and a Word Ladder; neither string appears on the front page text I fetched, so I cannot say where they sit. <span class=\"tag reading\">reading</span> This is a third growth style, and the one nearest Odile's: one roof, many paths, no roofs added. It would also explain why Sixpence never approached the 40-address limit that shaped Fennick; that is a theory from a link count, and Sixpence has not said so. The title reads like a policy statement for the whole catalogue; I have not asked what “take one” means."
+   }
+  ]
  }
 ]
